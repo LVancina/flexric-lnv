@@ -5,3 +5,6 @@ build/
 tags
 archives/
 test_results*.html
+.cache/
+codex_refs/
+xapp_mon_e2sm_kpm.conf
